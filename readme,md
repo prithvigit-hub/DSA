@@ -1,0 +1,136 @@
+Sparse Matrix Operations in C
+📌 Project Overview
+
+This project implements Sparse Matrix operations using the Triplet Representation in the C programming language.
+
+A sparse matrix is a matrix in which most of the elements are zero. Instead of storing all elements, we store only the non-zero elements along with their row and column positions. This helps reduce memory usage.
+
+The program takes two matrices as input and converts them into sparse matrix (triplet) form. It provides options to display matrices, perform matrix addition, and calculate the transpose of a matrix.
+
+✨ Features
+Sparse Matrix Conversion: Converts a normal matrix into triplet representation.
+Display Sparse Matrices: Displays matrices A and B in triplet form.
+Sparse Matrix Addition: Adds two sparse matrices using their row and column positions.
+Sparse Matrix Transpose: Calculates the transpose of matrix A.
+Menu-Driven Program: Allows users to select operations through a simple menu.
+🛠️ Technologies Used
+Programming Language: C
+Header File: stdio.h
+Concepts Used:
+Two-dimensional arrays
+Functions
+Loops and conditional statements
+Sparse matrix representation
+Matrix addition
+Matrix transpose
+📂 Project Structure
+text
+Sparse-Matrix/
+│
+├── main.c
+└── README.md
+
+📊 Triplet Representation
+
+The sparse matrix is represented using three columns:
+
+Row	Column	Value
+Total Rows	Total Columns	Non-zero Elements
+Row Index	Column Index	Element Value
+Row Index	Column Index	Element Value
+
+The first row stores the matrix dimensions and the total number of non-zero elements. The remaining rows store the positions and values of non-zero elements.
+
+Example:
+
+Original Matrix:
+
+text
+0  0  5
+0  8  0
+3  0  0
+
+
+Triplet Representation:
+
+text
+Row  Col  Value
+3    3    3
+0    2    5
+1    1    8
+2    0    3
+
+🚀 How to Run the Program
+1. Clone the Repository
+bash
+git clone <repository-url>
+
+2. Open the Project Folder
+bash
+cd Sparse-Matrix
+
+3. Compile the Program
+
+Using GCC:
+
+bash
+gcc main.c -o sparse
+
+4. Run the Program
+
+On Windows:
+
+bash
+sparse.exe
+
+
+On Linux/macOS:
+
+bash
+./sparse
+
+🖥️ Menu Options
+
+After entering two matrices, the program displays the following menu:
+
+text
+1. Display A & B
+2. Add (A + B)
+3. Transpose A
+4. Exit
+Choice:
+
+Option	Operation
+1	Display matrices A and B in triplet form
+2	Add matrices A and B
+3	Find the transpose of matrix A
+4	Exit the program
+🧠 Functions Used
+Function	Description
+toSparse()	Converts a normal matrix into triplet form
+inputMatrix()	Takes matrix input from the user
+displaySparse()	Displays a sparse matrix
+transposeSparse()	Calculates the transpose of a sparse matrix
+addSparse()	Performs addition of two sparse matrices
+main()	Controls the menu-driven program
+⚙️ Limitations
+Maximum matrix dimensions are 10 × 10.
+The sparse matrix representation supports up to 100 non-zero elements.
+Matrix addition is possible only when both matrices have the same dimensions.
+The transpose operation is performed on matrix A only.
+🎯 Learning Outcomes
+
+Through this project, you can understand:
+
+The concept of sparse matrices.
+How to represent sparse matrices using triplets.
+How to reduce memory usage by storing only non-zero elements.
+How to perform addition and transpose operations on sparse matrices.
+How to implement menu-driven programs using functions in C.
+👨‍💻 Author
+
+Your Name
+
+📜 License
+
+This project is created for educational and academic purposes.
