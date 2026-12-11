@@ -1,5 +1,4 @@
-Sparse Matrix Operations in C
-📌 Project Overview
+Sparse Matrix Operations in C Project Overview
 
 This project implements Sparse Matrix operations using the Triplet Representation in the C programming language.
 
@@ -7,7 +6,7 @@ A sparse matrix is a matrix in which most of the elements are zero. Instead of s
 
 The program takes two matrices as input and converts them into sparse matrix (triplet) form. It provides options to display matrices, perform matrix addition, and calculate the transpose of a matrix.
 
-✨ Features
+ Features
 Sparse Matrix Conversion: Converts a normal matrix into triplet representation.
 Display Sparse Matrices: Displays matrices A and B in triplet form.
 Sparse Matrix Addition: Adds two sparse matrices using their row and column positions.
@@ -23,7 +22,7 @@ Loops and conditional statements
 Sparse matrix representation
 Matrix addition
 Matrix transpose
-📂 Project Structure
+ Project Structure
 text
 Sparse-Matrix/
 │
@@ -89,7 +88,7 @@ On Linux/macOS:
 bash
 ./sparse
 
-🖥️ Menu Options
+Menu Options
 
 After entering two matrices, the program displays the following menu:
 
@@ -105,7 +104,7 @@ Option	Operation
 2	Add matrices A and B
 3	Find the transpose of matrix A
 4	Exit the program
-🧠 Functions Used
+ Functions Used
 Function	Description
 toSparse()	Converts a normal matrix into triplet form
 inputMatrix()	Takes matrix input from the user
@@ -113,24 +112,9 @@ displaySparse()	Displays a sparse matrix
 transposeSparse()	Calculates the transpose of a sparse matrix
 addSparse()	Performs addition of two sparse matrices
 main()	Controls the menu-driven program
-⚙️ Limitations
+ Limitations
 Maximum matrix dimensions are 10 × 10.
 The sparse matrix representation supports up to 100 non-zero elements.
 Matrix addition is possible only when both matrices have the same dimensions.
-The transpose operation is performed on matrix A only.
-🎯 Learning Outcomes
+The transpose operation is performed on matrix A only. Learning Outcomes
 
-Through this project, you can understand:
-
-The concept of sparse matrices.
-How to represent sparse matrices using triplets.
-How to reduce memory usage by storing only non-zero elements.
-How to perform addition and transpose operations on sparse matrices.
-How to implement menu-driven programs using functions in C.
-👨‍💻 Author
-
-Your Name
-
-📜 License
-
-This project is created for educational and academic purposes.
